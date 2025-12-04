@@ -1,0 +1,10 @@
+import random
+
+def generate_random_numbers(n):
+    return [random.randint(1, 100) for _ in range(n)]
+
+n = random.randint(10, 20)
+numbers = generate_random_numbers(n)
+
+for i in range(n):
+    print(f"Number {i+1}: {numbers[i]}")
